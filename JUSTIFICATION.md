@@ -66,3 +66,11 @@ Some gaps are smaller than the observed seed spread. At fee 0, Q-learning's mean
 The apparent benefit at 30,000 rather than 100,000 days needs confirmation with additional seeds and paired budget comparisons. I would next examine visit coverage and vary exploration and step-size settings, then test whether the recommendation survives errors in the demand model. I would also measure training profit if the manager must learn through actual orders. These checks would test reliability and deployment cost; the present results settle neither universal algorithm superiority nor real-shop profitability.
 
 ## 6. AI-use declaration
+
+I used OpenAI Codex to help me plan, implement and explain this assignment. Before working on the notebook, Codex drafted `DECOMPOSITION.md` and committed it to my fork. It described the subproblems, their inputs and outputs, data flow, constraints and assumptions, and an alternative way to divide the work.
+
+For the notebook, Codex provided implementations of the Bellman backup, epsilon-greedy action selection and the Q-learning update. I inserted these functions into Google Colab and ran the cells myself, in order and one at a time. Codex inspected the outputs, checked that the supplied tests passed and helped interpret the results. It also suggested choosing a delivery fee of 200 tenge after reviewing the fee comparison table.
+
+All reported measurements came from my own Colab execution. I downloaded the executed notebook and the generated `results.json`.
+
+The supplied checks provide evidence that the implemented functions behave correctly on the tested cases. They do not establish that every learned policy is optimal or that the synthetic shop represents a real business. I remain responsible for checking the submitted work and being able to explain the code, measurements and reasoning.
